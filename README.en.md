@@ -11,7 +11,7 @@ This is an unofficial app made by an individual. It is not affiliated with Nissa
 - Battery: SOH, capacity, the 96 cell voltages, battery temperatures, quick/normal charge counts, records and trends
 - Charging view, trips, eco-driving challenge, milestones, threshold alerts (can also be spoken)
 - Efficiency log by outside temperature
-- Driving and charging records (CSV), demo mode, text size, Japanese, English and Traditional Chinese
+- Driving and charging records (CSV), demo mode, text size, car look on Home (standard or NISMO), Japanese, English and Traditional Chinese
 - **ZESP3 minutes left (v0.1.3 and later, Japan only)**: ZESP3 is Nissan's charging plan in Japan. Turn on **ZESP3 minutes left** in Settings and save your Nissan ID and password, and the app shows the free fast and normal charging minutes left this month (off by default). After a fast charge the minutes are read again automatically. **ZESP READER** is built in with the author's permission. This is unofficial and may stop working if the site changes.
 
 ## Screens
@@ -33,7 +33,7 @@ Samples made with values from a real car's log.
 
 ## Install
 
-1. Download `ze1monitor-0.1.4.apk` from [Releases](https://github.com/kojipa/ze1monitor-releases/releases).
+1. Download `ze1monitor-0.1.5.apk` from [Releases](https://github.com/kojipa/ze1monitor-releases/releases).
 2. Open the file and install it (allow installing from this source if Android asks).
 3. Plug the adapter into the car's OBD2 port, choose it in the app and connect.
 
