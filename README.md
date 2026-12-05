@@ -33,7 +33,7 @@
 
 ## 入れ方
 
-1. [Releases](https://github.com/kojipa/ze1monitor-releases/releases) から `ze1monitor-0.1.6.apk` をダウンロードします。
+1. [Releases](https://github.com/kojipa/ze1monitor-releases/releases) から `ze1monitor-0.1.7.apk` をダウンロードします。
 2. ダウンロードしたファイルを開いてインストールします（「提供元不明のアプリ」の許可を求められたら許可してください）。
 3. アダプターを車の OBD2 端子に挿し、アプリでアダプターを選んで接続します。
 
