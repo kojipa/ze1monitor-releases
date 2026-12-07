@@ -33,7 +33,7 @@ Samples made with values from a real car's log.
 
 ## Install
 
-1. Download `ze1monitor-0.1.7.apk` from [Releases](https://github.com/kojipa/ze1monitor-releases/releases).
+1. Download `ze1monitor-0.1.8.apk` from [Releases](https://github.com/kojipa/ze1monitor-releases/releases).
 2. Open the file and install it (allow installing from this source if Android asks).
 3. Plug the adapter into the car's OBD2 port, choose it in the app and connect.
 
@@ -47,7 +47,7 @@ The following have not been checked on a real car yet:
 - Model years and grades other than the 2018 40 kWh
 - Driving and charging records, trips and alerts working correctly on a real car
 
-Please send anything you notice through the report form in the app's settings.
+Please send anything you notice through the report form in the app's settings. You can attach up to three images such as screenshots (v0.1.8 and later).
 
 ## Notes
 
